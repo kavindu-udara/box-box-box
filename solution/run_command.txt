@@ -1,1 +1,1 @@
-python solution/race_simulator.py
+bash -c "[ -f solution/RaceSimulator.class ] || javac solution/RaceSimulator.java; java -cp solution RaceSimulator"
